@@ -1,0 +1,25 @@
+# ISS Viewing Planner Agent - Dependencies
+# Simple ReAct Agent with Ollama or Groq
+# Python 3.11 or 3.12 recommended
+
+# LangChain core
+langchain-core>=0.3.0
+
+# LLM backends (pick one or both)
+langchain-ollama>=0.2.0    # Local - requires Ollama installed
+langchain-groq>=0.2.0      # Cloud - requires GROQ_API_KEY
+
+# Web framework
+streamlit>=1.28.0
+
+# HTTP requests
+requests>=2.31.0
+
+# Date/time parsing
+python-dateutil>=2.8.2
+
+# Timezone handling
+pytz>=2024.1
+
+# Environment variables
+python-dotenv>=1.0.0

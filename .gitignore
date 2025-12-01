@@ -50,6 +50,7 @@ coverage.xml
 .hypothesis/
 .pytest_cache/
 cover/
+.streamlit/secrets.toml
 
 # Translations
 *.mo
@@ -126,6 +127,8 @@ ipython_config.py
 
 # PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
 __pypackages__/
+.DS_Store
+Thumbs.db
 
 # Celery stuff
 celerybeat-schedule

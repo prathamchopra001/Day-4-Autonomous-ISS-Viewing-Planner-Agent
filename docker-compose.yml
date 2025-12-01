@@ -1,0 +1,32 @@
+# ISS Viewing Planner - Docker Compose
+# Self-contained with Ollama inside
+
+version: '3.8'
+
+services:
+  iss-planner:
+    build: .
+    container_name: iss-viewing-agent
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    environment:
+      - STREAMLIT_SERVER_HEADLESS=true
+    volumes:
+      # Persist Ollama models between container restarts
+      - ollama_data:/root/.ollama
+    restart: unless-stopped
+    # Increase shared memory for Ollama
+    shm_size: '2gb'
+    # For GPU support, uncomment the following:
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities: [gpu]
+
+volumes:
+  ollama_data:
